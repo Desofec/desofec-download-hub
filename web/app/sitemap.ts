@@ -8,7 +8,7 @@ const siteUrl = 'https://www.desofec.com';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const { goals, paths, tools, starterPacks } = await getCatalog();
-  const publicPages = ['/', '/onboarding', '/tools', '/paths', '/starter-packs', '/tutorials', '/business-launchpad', '/business-launchpad/automation-lab', '/business-launchpad/first-project', '/business-launchpad/proposal-builder', '/business-launchpad/results-tracker', '/plan', '/break-room', '/projects/first-app', '/privacy', '/terms', '/contact'];
+  const publicPages = ['/', '/onboarding', '/tools', '/paths', '/starter-packs', '/tutorials', '/business-launchpad', '/business-launchpad/automation-lab', '/business-launchpad/first-project', '/business-launchpad/proposal-builder', '/business-launchpad/results-tracker', '/plan', '/break-room', '/projects/first-app', '/privacy', '/privacy/english-tenses-book', '/terms', '/contact'];
   const tutorialPages = tutorials.map((tutorial) => tutorial.href);
 
   return [
